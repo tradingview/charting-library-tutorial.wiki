@@ -19,10 +19,10 @@ If you see 404 error page, then you need to request access to this repository at
 
 If you want to see the result of this tutorial right away, you need to do the following steps:
 
-1. Clone the [Tutorial Repo](https://github.com/tradingview/charting_library_tutorial):
+1. Clone the [Tutorial Repo](https://github.com/tradingview/charting-library-tutorial):
 
     ```bash
-    git clone https://github.com/tradingview/charting_library_tutorial.git
+    git clone https://github.com/tradingview/charting-library-tutorial.git
     ```
 
 1. Go to the repo folder and init git submodule with the charting library:
